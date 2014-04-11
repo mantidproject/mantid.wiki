@@ -1,0 +1,55 @@
+These instructions are from the assumptions of a blank newly installed Mac.
+
+1. First install Xcode and Xquartz ([xquartz.macosforge.org](http://xquartz.macosforge.org)) and then clone the  mantid git repository.
+
+2. Install Homebrew:
+
+         ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)” 
+
+3. Add the necessary 'taps'
+
+        brew tap homebrew/science
+        brew tap mantidproject/mantid
+
+4. Then install the dependencies (will make a mantid-developer formula soon)
+
+        brew install qt --with-qt3support
+        brew install pyqt
+        brew install sip
+        brew install qscintilla2
+        brew install poco
+        brew install boost
+        brew install gsl
+        brew install hdf5 --enable-cxx --c++11 --enable-fortran --enable-fortran2003
+        brew install libmxml
+        brew install muparser
+        brew install nexusformat
+        brew install oce
+        brew install openssl
+        brew install qwt5
+        brew install qwtplot3d
+        brew install google-perftools
+
+5. Now to install the ipython stuff for the terminal in MantidPlot.
+
+        sudo easy_install pip
+        sudo pip install ipython
+        sudo pip install pygments
+        sudo pip install pyzmq
+
+6. Add Homebrew’s site-packages to your python path.
+
+        mkdir -p ~/Library/Python/2.7/lib/python/site-packages
+        echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
+
+7. Then if you want to use the GUI for CMake you will need to install cmake from www.cmake.org
+
+8. Now run CMake and select the Xcode generator with the default native compilers.
+
+9. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
+
+        cd /path/to/my/build/dir
+        open Mantid.xcodeproj
+
+### Troubleshooting ###
+The main problem that can arise is due to python path issues.  This usually either arises at the CMake or Run from Xcode steps.  It is because the PYTHONPATH is not being picked up.
