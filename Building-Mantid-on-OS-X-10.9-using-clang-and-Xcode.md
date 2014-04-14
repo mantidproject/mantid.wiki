@@ -2,7 +2,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 1. First install Xcode and Xquartz ([xquartz.macosforge.org](http://xquartz.macosforge.org)) and then clone the  mantid git repository.
 
-2. Install Homebrew:
+2. Install [Homebrew](https://github.com/Homebrew/homebrew):
 
          ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)” 
 
