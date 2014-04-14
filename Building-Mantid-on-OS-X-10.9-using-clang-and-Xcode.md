@@ -42,11 +42,17 @@ These instructions are from the assumptions of a blank newly installed Mac.
         mkdir -p ~/Library/Python/2.7/lib/python/site-packages
         echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 
-7. Then if you want to use the GUI for CMake you will need to install cmake from www.cmake.org
+7. Now you need to patch a header in your python!
 
-8. Now run CMake and select the Xcode generator with the default native compilers.
+        cd /usr/include/python2.7/
+        sudo cp pyport.h pyport.h.original
+        sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
 
-9. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
+8. Then if you want to use the GUI for CMake you will need to install cmake from www.cmake.org
+
+9. Now run CMake and select the Xcode generator with the default native compilers.
+
+10. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
 
         cd /path/to/my/build/dir
         open Mantid.xcodeproj
