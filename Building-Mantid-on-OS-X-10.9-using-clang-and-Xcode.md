@@ -62,3 +62,4 @@ These instructions are from the assumptions of a blank newly installed Mac.
 ### Troubleshooting ###
 1. The main problem that can arise is due to python path issues.  This usually either arises at the CMake or Run from Xcode steps.  It is because the PYTHONPATH is not being picked up.
 2. If you have upgraded to Mavericks (OS X 10.9) from a previous version of OS X with homebrew already installed then you may encounter some issues related to the fact that the default std lib has changed.  The easiest way to avoid this is to remove and then re-install all your formulas.
+3. You may find that if you build the **MantdPlot** target then you will get errors when you run, such as _Can't start python_ and _Cannot load Curve Fitting Plugins_, this is due to the fact that the MantidPlot target does not contain all the dependencies.  You are best, if you are unsure of the hierarchy, to just use the ALL_BUILD target and then switch the MantidPlot to run.
