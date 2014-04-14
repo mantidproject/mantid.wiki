@@ -48,6 +48,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
         sudo cp pyport.h pyport.h.original
         sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
 
+   **Note**: If Xcode updates for any reason, the patch will be lost.
+
 8. Then if you want to use the GUI for CMake you will need to install cmake from www.cmake.org
 
 9. Now run CMake and select the Xcode generator with the default native compilers.
