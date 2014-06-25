@@ -37,6 +37,10 @@ These instructions are from the assumptions of a blank newly installed Mac.
         sudo pip install pygments
         sudo pip install pyzmq
 
+6. Install the theme for sphinx
+        
+        sudo pip install sphinx_bootstrap_theme
+
 6. Add Homebrew’s site-packages to your python path.
 
         mkdir -p ~/Library/Python/2.7/lib/python/site-packages
