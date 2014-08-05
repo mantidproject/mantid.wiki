@@ -4,7 +4,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 2. Install [Homebrew](http://brew.sh):
 
-         ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)” 
+         ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
 3. Add the necessary 'taps'
 
