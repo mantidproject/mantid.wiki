@@ -48,7 +48,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 7. Now you need to patch a header in your python!
 
-        cd /usr/include/python2.7/
+        cd /System/Library/Frameworks/Python.framework/Headers
         sudo cp pyport.h pyport.h.original
         sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
 
