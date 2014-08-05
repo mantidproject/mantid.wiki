@@ -4,6 +4,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 2. Install Apple's Command Line tools
 
+         xcode-select --install
 
 2. Install [Homebrew](http://brew.sh):
 
