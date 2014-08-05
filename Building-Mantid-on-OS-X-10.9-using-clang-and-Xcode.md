@@ -2,7 +2,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 1. First install Xcode and Xquartz ([xquartz.macosforge.org](http://xquartz.macosforge.org)) and then clone the  mantid git repository.
 
-2. Install Apple's Command Line tools
+2. Install Apple's Command Line tools (without this then /usr/include will not exist)
 
          xcode-select --install
 
@@ -52,7 +52,12 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
 7. Now you need to patch a header in your python!
 
+        cd /usr/include/python2.7
+or
+
         cd /System/Library/Frameworks/Python.framework/Headers
+then
+
         sudo cp pyport.h pyport.h.original
         sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
 
