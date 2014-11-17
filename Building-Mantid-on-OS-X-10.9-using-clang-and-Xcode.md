@@ -22,7 +22,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install sip
         brew install qscintilla2
         brew install poco
-        brew install boost --with-python
+        brew install boost --c++11 
+        brew install boost-python --c++11
         brew install gsl
         brew install hdf5 --enable-cxx --c++11 --enable-fortran --enable-fortran2003
         brew install libmxml
