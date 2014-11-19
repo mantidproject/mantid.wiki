@@ -28,7 +28,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install hdf5 --enable-cxx --c++11 --enable-fortran --enable-fortran2003
         brew install libmxml
         brew install muparser
-        brew install nexusformat
+        brew install nexusformat --c++11
+        brew install jsoncpp
         brew install oce
         brew install openssl
         brew install qwt5
