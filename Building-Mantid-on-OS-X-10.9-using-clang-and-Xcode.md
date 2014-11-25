@@ -21,7 +21,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install pyqt
         brew install sip
         brew install qscintilla2
-        brew install poco
+        brew install poco --c++11
         brew install boost --c++11 
         brew install boost-python --c++11
         brew install gsl
