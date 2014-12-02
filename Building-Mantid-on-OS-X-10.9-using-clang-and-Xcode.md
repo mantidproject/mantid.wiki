@@ -18,6 +18,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 4. Then install the dependencies (will make a mantid-developer formula soon)
 
         brew install qt --with-qt3support
+        brew install cmake --with-qt
         brew install pyqt
         brew install sip
         brew install qscintilla2
