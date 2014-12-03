@@ -67,11 +67,9 @@ then
 
    **Note**: If Xcode updates for any reason, the patch will be lost.
 
-8. Then if you want to use the GUI for CMake you will need to install cmake from www.cmake.org
+8. Now run CMake and select the Xcode generator with the default native compilers.
 
-9. Now run CMake and select the Xcode generator with the default native compilers.
-
-10. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
+9. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
 
         cd /path/to/my/build/dir
         open Mantid.xcodeproj
