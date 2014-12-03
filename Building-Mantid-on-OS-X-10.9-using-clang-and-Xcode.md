@@ -19,8 +19,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
         brew install qt --with-qt3support
         brew install cmake --with-qt
-        brew install pyqt
-        brew install sip
+        brew install sip --build-from-source
+        brew install pyqt --build-from-source
         brew install qscintilla2
         brew install poco --c++11
         brew install boost --c++11 
