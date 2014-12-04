@@ -1,6 +1,6 @@
 These instructions are from the assumptions of a blank newly installed Mac.
 
-1. First install Xcode and Xquartz ([xquartz.macosforge.org](http://xquartz.macosforge.org)) and then clone the  mantid git repository.
+1. First install Xcode and then clone the mantid git repository.
 
 2. Install Apple's Command Line tools (without this then /usr/include will not exist)
 
@@ -15,8 +15,11 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew tap homebrew/science
         brew tap mantidproject/mantid
 
-4. Then install the dependencies (will make a mantid-developer formula soon)
+4. Install Homebrew Cask
+        brew install caskroom/cask/brew-cask
 
+5. Then install the dependencies (will make a mantid-developer formula soon)
+        brew cask install xquartz
         brew install qt --with-qt3support
         brew install cmake --with-qt
         brew install sip --build-from-source
@@ -37,7 +40,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install qwtplot3d
         brew install google-perftools
 
-5. Now to install the ipython stuff for the terminal in MantidPlot.
+6. Now to install the ipython stuff for the terminal in MantidPlot.
 
         sudo easy_install pip
         sudo pip install sphinx
@@ -45,16 +48,16 @@ These instructions are from the assumptions of a blank newly installed Mac.
         sudo pip install pygments
         sudo pip install pyzmq
 
-6. Install the theme for sphinx
+7. Install the theme for sphinx
         
         sudo pip install sphinx_bootstrap_theme
 
-6. Add Homebrew’s site-packages to your python path.
+8. Add Homebrew’s site-packages to your python path.
 
         mkdir -p ~/Library/Python/2.7/lib/python/site-packages
         echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 
-7. Now you need to patch a header in your python!
+9. Now you need to patch a header in your python!
 
         cd /usr/include/python2.7
 or
@@ -67,9 +70,9 @@ then
 
    **Note**: If Xcode updates for any reason, the patch will be lost.
 
-8. Now run CMake and select the Xcode generator with the default native compilers.
+10. Now run CMake and select the Xcode generator with the default native compilers.
 
-9. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
+11. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
 
         cd /path/to/my/build/dir
         open Mantid.xcodeproj
