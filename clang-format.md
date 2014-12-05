@@ -1,0 +1,16 @@
+This page describes how to use and configure [clang-format](http://clang.llvm.org/docs/ClangFormat.html) (v3.4). clang-format is a command line tool built on top of llvm that enforces whitespace conventions for c/c++ code. The configuration for it ([.clang-format](https://github.com/mantidproject/mantid/blob/master/.clang-format)) is in the root directory of the repository and is discovered by the tool automatically. Mantid uses the llvm style.
+
+Configure your favorite IDE or editor for using clang-format
+------------------------------------------------------------
+
+Most everything can attach to clang-format. The list in [clang-format's documentation](http://clang.llvm.org/docs/ClangFormat.html).
+* [BBEdit](http://clang.llvm.org/docs/ClangFormat.html#bbedit-integration)
+* [emacs](http://clang.llvm.org/docs/ClangFormat.html#emacs-integration)
+* [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration)
+* [Visual Studio](http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration)
+* [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format)
+
+Others have plugins/config from other sources:
+* [Sublime](http://www.chromium.org/developers/sublime-text) (hiding in the page)
+* [QTCreator](https://gist.github.com/Uflex/7086827) (gist describing howto)
+* [XCode](https://github.com/travisjeffery/ClangFormat-Xcode) (on github)
