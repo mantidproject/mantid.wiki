@@ -17,7 +17,7 @@ Configure your favorite IDE or editor for using clang-format
 Most everything can attach to clang-format. The list in [clang-format's documentation](http://clang.llvm.org/docs/ClangFormat.html).
 * [BBEdit](http://clang.llvm.org/docs/ClangFormat.html#bbedit-integration)
 * [emacs](http://clang.llvm.org/docs/ClangFormat.html#emacs-integration)
-* [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration)
+* [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration) (llvm) or [vim](https://github.com/rhysd/vim-clang-format) (rhysd)
 * [Visual Studio](http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration)
 * [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format)
 
