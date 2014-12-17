@@ -16,9 +16,11 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew tap mantidproject/mantid
 
 4. Install Homebrew Cask
+
         brew install caskroom/cask/brew-cask
 
 5. Then install the dependencies (will make a mantid-developer formula soon)
+
         brew cask install xquartz
         brew install qt --with-qt3support
         brew install cmake --with-qt
