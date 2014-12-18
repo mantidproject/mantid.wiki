@@ -26,3 +26,4 @@ Others have plugins/config from other sources:
 * [QTCreator](https://gist.github.com/Uflex/7086827) (gist describing howto. Ignore the configuration and just select LLVM and it will be available in the Tools->Beautifier menu)
 ** To configure a keyboard shortcut go to "Tools->Options->Environment->Keyboard and search for ClangFormat. Add your desired short cut 
 * [XCode](https://github.com/travisjeffery/ClangFormat-Xcode) (on github)
+* [Eclipse] (https://github.com/wangzw/cppstyle) (replace Google with LLVM as style)
