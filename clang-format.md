@@ -23,5 +23,5 @@ Most everything can attach to clang-format. The list in [clang-format's document
 
 Others have plugins/config from other sources:
 * [Sublime](http://www.chromium.org/developers/sublime-text) (hiding in the page)
-* [QTCreator](https://gist.github.com/Uflex/7086827) (gist describing howto. Ignore the configuration and just select LLVM)
+* [QTCreator](https://gist.github.com/Uflex/7086827) (gist describing howto. Ignore the configuration and just select LLVM and it will be available in the Tools->Beautifier menu)
 * [XCode](https://github.com/travisjeffery/ClangFormat-Xcode) (on github)
