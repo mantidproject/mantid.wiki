@@ -19,7 +19,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
         brew install caskroom/cask/brew-cask
 
-5a. Install required dependencies (will make a mantid-developer formula soon)
+5. Install required dependencies (will make a mantid-developer formula soon)
 
         brew cask install xquartz
         brew install qt --with-qt3support
@@ -42,7 +42,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install qwtplot3d
         brew install google-perftools
 
-5b. Optional: for cmake-gui
+Optional: for cmake-gui
 
         brew cask install cmake
 
