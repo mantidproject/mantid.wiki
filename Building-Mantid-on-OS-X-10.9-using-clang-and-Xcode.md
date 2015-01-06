@@ -31,7 +31,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install boost --c++11 
         brew install boost-python --c++11
         brew install gsl
-        brew install hdf5 --with-cxx --c++11 --with-fortran --with-fortran2003
+        brew install hdf5 --with-cxx --c++11 --with-fortran --with-fortran2003 --without-check
         brew install libmxml
         brew install muparser
         brew install nexusformat --c++11
