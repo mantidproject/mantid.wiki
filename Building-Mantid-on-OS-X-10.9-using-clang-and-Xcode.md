@@ -23,7 +23,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
         brew cask install xquartz
         brew install qt --with-qt3support
-        brew install cmake --with-qt
+        brew install cmake
+        brew cask install cmake (optional, adds cmake-gui)
         brew install sip --build-from-source
         brew install pyqt --build-from-source
         brew install qscintilla2
