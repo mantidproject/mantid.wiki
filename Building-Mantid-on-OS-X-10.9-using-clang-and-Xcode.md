@@ -19,7 +19,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
 
         brew install caskroom/cask/brew-cask
 
-5. Then install the dependencies (will make a mantid-developer formula soon)
+5a. Install required dependencies (will make a mantid-developer formula soon)
 
         brew cask install xquartz
         brew install qt --with-qt3support
@@ -41,6 +41,10 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
+
+5b. Optional: for cmake-gui
+
+        brew cask install cmake
 
 6. Now to install the ipython stuff for the terminal in MantidPlot.
 
