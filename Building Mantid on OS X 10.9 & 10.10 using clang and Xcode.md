@@ -26,7 +26,7 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install cmake
         brew install sip --build-from-source
         brew install pyqt --build-from-source
-        brew install qscintilla2
+        brew install qscintilla2 --build-from-source
         brew install poco --c++11
         brew install boost --c++11 
         brew install boost-python --c++11
