@@ -53,6 +53,7 @@ Optional: for cmake-gui
         sudo pip install ipython
         sudo pip install pygments
         sudo pip install pyzmq
+        sudo pip install dsfinterp
 
 7. Install the theme for sphinx
         
