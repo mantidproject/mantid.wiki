@@ -1,4 +1,4 @@
-These instructions are from the assumptions of a blank newly installed Mac.
+These instructions are from the assumptions of a blank newly installed Mac and want to use the system python. Other python distributions may work but have not been tested. 
 
 1. First install Xcode and then clone the mantid git repository.
 
@@ -37,7 +37,8 @@ These instructions are from the assumptions of a blank newly installed Mac.
         brew install muparser
         brew install nexusformat --c++11
         brew install jsoncpp
-        brew install oce
+        # adding --without-tbb simplifies packaging. 
+        brew install oce --without-tbb 
         brew install openssl
         brew install qwt5
         brew install qwtplot3d
