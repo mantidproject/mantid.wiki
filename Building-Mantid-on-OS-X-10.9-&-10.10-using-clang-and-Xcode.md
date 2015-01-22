@@ -25,6 +25,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew cask install xquartz
         brew install qt --with-qt3support
         brew install cmake
+        # sip,pyqt and qscintilla2 bring in homebrew's python if installed with --build-bottle.
+        # sip,pyqt and qscintilla2 bring in homebrew's python unless we add --build-from-source.  
         brew install sip --build-from-source
         brew install pyqt --build-from-source
         brew install qscintilla2 --build-from-source
