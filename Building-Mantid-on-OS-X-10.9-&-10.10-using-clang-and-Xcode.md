@@ -46,11 +46,11 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install qwtplot3d
         brew install google-perftools
 
-Optional: for cmake-gui
+6. Optional: for cmake-gui
 
         brew cask install cmake
 
-6. Now to install the ipython stuff for the terminal in MantidPlot.
+7. Now to install the ipython stuff for the terminal in MantidPlot.
 
         sudo easy_install pip
         sudo pip install sphinx
@@ -58,16 +58,16 @@ Optional: for cmake-gui
         sudo pip install pygments
         sudo pip install pyzmq
 
-7. Install the theme for sphinx
+8. Install the theme for sphinx
         
         sudo pip install sphinx_bootstrap_theme
 
-8. Add Homebrew’s site-packages to your python path.
+9. Add Homebrew’s site-packages to your python path.
 
         mkdir -p ~/Library/Python/2.7/lib/python/site-packages
         echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 
-9. Now you need to patch a header in your python!
+10. Now you need to patch a header in your python!
 
         cd /usr/include/python2.7
 or
@@ -80,9 +80,9 @@ then
 
    **Note**: If Xcode updates for any reason, the patch will be lost.
 
-10. Now run CMake and select the Xcode generator with the default native compilers.
+11. Now run CMake and select the Xcode generator with the default native compilers.
 
-11. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
+12. Now open the project in Xcode (doing this from the command line to ensure the PYTHONPATH is correctly picked up by Xcode).
 
         cd /path/to/my/build/dir
         open Mantid.xcodeproj
