@@ -32,6 +32,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install qscintilla2 --build-from-source
         brew install poco --c++11
         brew install boost --c++11 
+        # boost-python brings in homebrew's python if installed with --build-bottle.
         brew install boost-python --c++11
         brew install gsl
         brew install hdf5 --with-cxx --c++11 --with-fortran --with-fortran2003 --without-check
