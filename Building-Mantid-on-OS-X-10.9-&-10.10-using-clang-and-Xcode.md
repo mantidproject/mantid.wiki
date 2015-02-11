@@ -56,7 +56,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         sudo easy_install pip
         sudo pip install sphinx
         sudo pip install ipython
-        sudo pip install pygments
+        # documentation currently fails to build with pygments 2.0.1 
+        sudo pip install pygments==1.6
         sudo pip install pyzmq
 
 8. Install the theme for sphinx
