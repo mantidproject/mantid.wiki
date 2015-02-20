@@ -40,8 +40,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install muparser
         brew install nexusformat --c++11
         brew install jsoncpp
-        # adding --without-tbb simplifies packaging. 
-        brew install oce --without-tbb 
+        brew install oce 
         brew install openssl
         brew install qwt5
         brew install qwtplot3d
