@@ -14,10 +14,12 @@ Mantid prerequisites can be found for example [here] (https://github.com/mantidp
     * Install OpenCascade libraries as: `sudo port install oce -tbb`
     * libNeXus: macports do not contain libNeXus. 
         1. Download the source code from the [developers website] (http://download.nexusformat.org/kits/)
-        2. Build and install it:  
-        `% ./configure —prefix=/opt/local`     
-        `% make`     
-        `% sudo make install`  
+        2. Build and install it:
+        ``` 
+        % ./configure —prefix=/opt/local
+        % make
+        % sudo make install
+        ```
         You may need to install additional packages to be able to build libNeXus.
         3. Warning: libNeXus must be recompiled after update of the macports if it's dependencies have been updated. Otherwise it may depend on some non-existent libraries.
     * jsoncpp: mantid/Code/Mantid/Framework/DataObjects/src/NoShape.cpp line 3 contains:  
