@@ -30,6 +30,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install sip --build-from-source
         brew install pyqt --build-from-source
         brew install qscintilla2 --build-from-source
+        brew install openssl
         # unit tests fail with 1.6.0.
         brew install poco147p1 --c++11
         brew install boost --c++11 
@@ -43,7 +44,6 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install jsoncpp
         # Mantid fails to build against 6.8.0 
         brew install opencascade671 
-        brew install openssl
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
