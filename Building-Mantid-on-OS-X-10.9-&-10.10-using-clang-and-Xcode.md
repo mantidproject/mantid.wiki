@@ -42,7 +42,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install muparser
         brew install nexusformat --c++11
         brew install jsoncpp
-        brew install opencascade 
+        #removing tbb simplifies packaging
+        brew install opencascade --without-tbb
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
