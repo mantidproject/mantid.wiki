@@ -42,8 +42,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install muparser
         brew install nexusformat --c++11
         brew install jsoncpp
-        # Mantid fails to build against 6.8.0 
-        brew install opencascade671 
+        brew install opencascade 
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
