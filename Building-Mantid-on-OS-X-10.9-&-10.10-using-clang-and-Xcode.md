@@ -37,7 +37,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         # boost-python brings in homebrew's python if installed with --build-bottle.
         brew install boost-python --c++11
         brew install gsl
-        brew install hdf5 --with-cxx --c++11 --with-fortran --with-fortran2003 --without-check
+        brew install hdf5 --with-cxx --c++11
         brew install libmxml
         brew install muparser
         brew install nexusformat --c++11
