@@ -55,10 +55,10 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 7. Now to install the ipython stuff for the terminal in MantidPlot.
 
         sudo easy_install pip
-        sudo pip install sphinx
-        sudo pip install ipython
-        sudo pip install pygments
-        sudo pip install pyzmq
+        sudo -H pip install sphinx
+        sudo -H pip install ipython
+        sudo -H pip install pygments
+        sudo -H pip install pyzmq
 
 8. Install the theme for sphinx
         
