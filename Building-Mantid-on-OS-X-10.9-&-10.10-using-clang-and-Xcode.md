@@ -71,16 +71,27 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
 10. Now you need to patch a header in your python!
 
-        cd /usr/include/python2.7
-or
+  a. If building on the command line with make or ninja.
 
-        cd /System/Library/Frameworks/Python.framework/Headers
+        cd /usr/include/python2.7
+  or
+
+        cd /System/Library/Frameworks/Python.framework/Headers 
+  then
+
+        sudo cp pyport.h pyport.h.original
+        sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
+
+  b. If building with Xcode on OS X Yosemite 
+
+        cd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7
 then
 
         sudo cp pyport.h pyport.h.original
         sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
 
-   **Note**: If Xcode updates for any reason, the patch will be lost.
+  **Note**: If Xcode updates for any reason, the patch will be lost.
+
 
 11. Now run CMake and select the Xcode generator with the default native compilers.
 
