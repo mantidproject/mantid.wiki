@@ -56,7 +56,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
         sudo easy_install pip
         sudo -H pip install sphinx
-        sudo -H pip install ipython
+        sudo -H pip install ipython[notebook]
         sudo -H pip install pygments
         sudo -H pip install pyzmq
 
