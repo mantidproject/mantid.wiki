@@ -64,6 +64,10 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         
         sudo pip install sphinx_bootstrap_theme
 
+9. Install other python dependencies
+
+        sudo pip install psutil
+
 9. Add Homebrew’s site-packages to your python path.
 
         mkdir -p ~/Library/Python/2.7/lib/python/site-packages
