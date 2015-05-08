@@ -6,7 +6,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
          xcode-select --install
 
-2. Install [Homebrew](http://brew.sh):
+2. Install [Homebrew](http://brew.sh). If you already have Homebrew and are upgrading the OS follow the instructions [here](http://ryantvenge.com/2014/09/ruby-homebrea-yosemite/):
 
          ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
