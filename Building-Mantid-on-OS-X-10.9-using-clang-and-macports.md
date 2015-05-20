@@ -16,7 +16,7 @@ Mantid prerequisites can be found for example [here] (https://github.com/mantidp
         1. Download the source code from the [developers website] (http://download.nexusformat.org/kits/)
         2. Build and install it:
         ``` 
-        % ./configure —prefix=/opt/local
+        % ./configure --prefix=/opt/local
         % make
         % sudo make install
         ```
@@ -52,9 +52,19 @@ Mantid prerequisites can be found for example [here] (https://github.com/mantidp
       `-DMAKE_VATES=FALSE \`  
       `-DMACPORTS=TRUE \`  
       `-DCMAKE_INSTALL_PREFIX=path_where_to_install_mantid  /path_to_repository/mantid/Code/Mantid`
-5. Pay attention that packaging of the documentation and VATES support are switched off. I did not manage to build them for the moment.
+5. Pay attention that packaging of the documentation is switched off. I did not manage to build it for the moment.
 6. Build mantid running `make` or `make -j number_of_threads`
 7. You may create the dmg package running the `make package` command
 8. You may also install Mantid using the `make install` command. Warning: if you do not want to install Mantid in /Applications, correct the CMAKE_INSTALL_PREFIX in the cmake_install.cmake file in your build directory.
 
+### Building VATES
 
+Starting from Mantid 3.4, it is possible to build it with VATES support using macports. 
+
+1. Build Paraview using the [following instruction] (http://www.mantidproject.org/Building_VATES).
+
+2. Set cmake option `-DMAKE_VATES=TRUE`
+
+3. Set path to the paraview build directory: `-DParaView_DIR=/put_your_path_here` 
+
+4. Run steps 6-7(8) to build/install Mantid
