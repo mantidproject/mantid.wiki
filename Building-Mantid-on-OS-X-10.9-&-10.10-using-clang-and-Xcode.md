@@ -43,7 +43,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install nexusformat --c++11
         brew install jsoncpp
         #removing tbb simplifies packaging
-        brew install oce0p16p1 --without-tbb
+        brew install oce --without-tbb
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
