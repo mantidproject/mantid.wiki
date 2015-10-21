@@ -27,3 +27,4 @@ Others have plugins/config from other sources:
 ** To configure a keyboard shortcut go to "Tools->Options->Environment->Keyboard and search for ClangFormat. Add your desired short cut 
 * [XCode](https://github.com/travisjeffery/ClangFormat-Xcode) (on github)
 * [Eclipse] (https://github.com/wangzw/cppstyle) (replace Google with LLVM as style)
+* CLion (Add clang-format as an external tool in File->Settings, Tools->External tools and put `-i -style=file $FilePath$` in the "Parameters" field. You can then bind a key which will clang-format the current file.)
