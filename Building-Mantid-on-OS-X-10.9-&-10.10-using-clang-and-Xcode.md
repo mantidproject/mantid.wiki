@@ -24,7 +24,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
         brew cask install xquartz
         brew install openssl
-        brew install qt --with-qt3support
+        brew install qt --with-qt3support --build-bottle
         brew install cmake
         # sip,pyqt and qscintilla2 bring in homebrew's python if
         # installed with --build-bottle. And add --build-from-source.
@@ -43,7 +43,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install nexusformat --c++11
         brew install jsoncpp
         #removing tbb simplifies packaging
-        brew install oce --without-tbb
+        brew install oce --without-tbb --build-bottle
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
