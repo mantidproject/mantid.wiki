@@ -23,6 +23,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
    If you plan on distributing your application bundle, change `brew install` to `brew install --build-bottle`
 
         brew cask install xquartz
+        # mactex is optional, needed for parsing equations in qthelp documentation.
+        brew cask install mactex
         brew install openssl
         brew install qt --with-qt3support --build-bottle
         brew install cmake
