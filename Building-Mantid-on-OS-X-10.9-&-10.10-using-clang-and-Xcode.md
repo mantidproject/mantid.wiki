@@ -88,15 +88,15 @@ These instructions are from the assumptions of a blank newly installed Mac and w
   then
 
         sudo cp pyport.h pyport.h.original
-        sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
+        sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
 
   b. If building with Xcode on OS X Yosemite 
 
-        cd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7
+        cd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7
 then
 
         sudo cp pyport.h pyport.h.original
-        sudo patch pyport.h $MANTIDCHECKOUTROOT/Code/Mantid/Build/pyport.patch
+        sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
 
   **Note**: If Xcode updates for any reason, the patch will be lost.
 
