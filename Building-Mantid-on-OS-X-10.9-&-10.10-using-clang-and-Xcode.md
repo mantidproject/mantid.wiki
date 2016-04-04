@@ -34,7 +34,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install pyqt --build-from-source
         brew install qscintilla2 --build-from-source
         # unit tests fail with 1.6.0.
-        brew install poco147p1 --c++11
+        brew install poco --c++11
         brew install boost --c++11 
         # boost-python brings in homebrew's python if installed with --build-bottle.
         brew install boost-python --c++11 --build-from-source
