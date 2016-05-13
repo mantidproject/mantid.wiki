@@ -17,7 +17,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
 4. Install Homebrew Cask
 
-        brew install caskroom/cask/brew-cask
+        brew tap caskroom/cask
 
 5. Install required dependencies (will make a mantid-developer formula soon)
    If you plan on distributing your application bundle, change `brew install` to `brew install --build-bottle`
