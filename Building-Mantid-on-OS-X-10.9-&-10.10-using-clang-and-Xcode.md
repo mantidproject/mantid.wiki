@@ -14,9 +14,6 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
         brew tap homebrew/science
         brew tap mantidproject/mantid
-
-4. Install Homebrew Cask
-
         brew tap caskroom/cask
 
 5. Install required dependencies (will make a mantid-developer formula soon)
