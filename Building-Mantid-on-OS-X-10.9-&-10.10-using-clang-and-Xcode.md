@@ -68,6 +68,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 9. Install other python dependencies
 
         sudo pip install psutil
+        sudo pip install numpy
 
 9. Add Homebrew’s site-packages to your python path.
 
