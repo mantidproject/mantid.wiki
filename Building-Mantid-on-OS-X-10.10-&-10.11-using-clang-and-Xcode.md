@@ -69,8 +69,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
         sudo pip install psutil
         sudo pip install numpy
-        sudo -H pip install cython
-        sudo -H pip install h5py
+        brew install h5py
 
 9. Add Homebrew’s site-packages to your python path.
 
