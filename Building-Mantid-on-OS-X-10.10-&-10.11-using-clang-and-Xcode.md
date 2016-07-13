@@ -47,6 +47,10 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install qwtplot3d
         brew install google-perftools
 
+6. Uninstall homebrew Python that some of the dependencies insist on installing
+
+        brew uninstall python
+
 6. Optional: for cmake-gui
 
         brew cask install cmake
