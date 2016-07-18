@@ -1,5 +1,9 @@
 This page describes how to use and configure [clang-format](http://clang.llvm.org/docs/ClangFormat.html). clang-format is a command line tool built on top of llvm that enforces whitespace conventions for c/c++ code. The configuration for it ([.clang-format](https://github.com/mantidproject/mantid/blob/master/.clang-format)) is in the root directory of the repository and is discovered by the tool automatically. clang-format includes support for e.g. the coding styles: LLVM, Google, Chromium and Mozilla. Mantid uses the [llvm style](http://llvm.org/docs/CodingStandards.html#source-code-formatting), see also the Mantid C++ coding standards [page](http://www.mantidproject.org/C%2B%2B_Coding_Standards).
 
+Version
+-------
+Formatting is enforced by the build servers, which use version `3.6`. It is strongly advised to use this version also.
+
 Using git to format
 ------------------------
 There is a tool, [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format), which adds support to git to automatically format code that is added before it is committed. This only changes the formatting of the lines that you have already edited. In general, after you make your changes you can do the following
@@ -18,7 +22,7 @@ Most everything can attach to clang-format. The list in [clang-format's document
 * [BBEdit](http://clang.llvm.org/docs/ClangFormat.html#bbedit-integration)
 * [emacs](http://clang.llvm.org/docs/ClangFormat.html#emacs-integration)
 * [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration) (llvm) or [vim](https://github.com/rhysd/vim-clang-format) (rhysd)
-* [Visual Studio](http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration)
+* [Visual Studio](http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration): See notes below
 * [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format)
 
 Others have plugins/config from other sources:
@@ -28,3 +32,8 @@ Others have plugins/config from other sources:
 * [XCode](https://github.com/travisjeffery/ClangFormat-Xcode) (on github)
 * [Eclipse] (https://github.com/wangzw/cppstyle) (replace Google with LLVM as style)
 * CLion (Add clang-format as an external tool in File->Settings, Tools->External tools and put `-i -style=file $FilePath$` in the "Parameters" field. You can then bind a key which will clang-format the current file.)
+
+Visual Studio Integration
+-------------------------
+
+The above link only provides the plugin for the most recent SVN build. The plugin built against clang-format 3.6 can be found [here](http://llvm.org/pre-releases/win-snapshots/ClangFormat-r228731.vsix)
