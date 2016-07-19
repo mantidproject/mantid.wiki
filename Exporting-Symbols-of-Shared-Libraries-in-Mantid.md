@@ -6,15 +6,15 @@ Mantid has been using the default symbol behaviour of MSVC and GCC up until now.
 By default everything is hidden for `MSVC` and everything is visible
 for `gcc`. Because of this difference in visibility, a development branch
 might pass on the *RHEL X* and *Ubuntu* builds,  but can nevertheless fail
-on *Windows*. This leads to waisted time and effort in order find and understand
+on *Windows*. This leads to waisted time and effort in order to find and understand
 the underlying issue. Hence, providing a common symbol visibility should streamline
 our development resources.
 
 ## Exporting symbols
 
-The specification of the exported symbols is achieved via an extended attribute syntax which is compiler-dependent. `MSVC` achieves this using `__declspec(dllexport)` and `__declspec(dllimport)`(see [here](https://msdn.microsoft.com/en-us/library/3y1sfaz2.aspx)). `gcc` makes use of `__attribute__ ((visibility ("default")))` (see [here](https://gcc.gnu.org/wiki/Visibility)) and compiler flags to set the visibility to `hidden`.
+The specification of the exported symbols is achieved via an extended attribute syntax which is compiler-dependent. `MSVC` achieves this using `__declspec(dllexport)` and `__declspec(dllimport)`(see [here](https://msdn.microsoft.com/en-us/library/3y1sfaz2.aspx)). `gcc` makes use of `__attribute__ ((visibility ("default")))` and compiler flags (see [here](https://gcc.gnu.org/wiki/Visibility)).
 
-This attribute syntax is used in the library-specfic `DllConfig.h` file. In the case of the `API` library then contents of the file are essentially:
+This attribute syntax is used in the library-specfic `DllConfig.h` file. In the case of the `API` library the contents of the file are essentially:
 
 ```cpp
 #ifdef IN_MANTID_API
@@ -26,7 +26,7 @@ This attribute syntax is used in the library-specfic `DllConfig.h` file. In the 
 #endif /* IN_MANTID_API*/
 ```
 
-Developers will then use `MANTID_API_DLL` to specify which class/functions should be exported. (The use case of the extern macro is discussed below.) A typical use case would be:
+Developers will then use `MANTID_API_DLL` to specify which class/functions should be exported. (The use case of the extern macro is discussed below.) Typical usage would be:
 
 ```cpp
 \\ in foo.h which is part of the API shared library
@@ -42,8 +42,6 @@ class MANTID_API_DLL Foo {
 ```
 
 **Important:** Each library will have its own `DllConfig.h` with its own export macro, i.e. exporting in `Kernel` requires the use of `MANTID_KERNEL_DLL` and so on.
-
-### `GCC`
 
 ## Changes
 
