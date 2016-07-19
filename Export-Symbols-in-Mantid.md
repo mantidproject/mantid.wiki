@@ -1,4 +1,3 @@
-# Export Symbols in Mantid
 
 For a good introduction to export symbols and what the nuances of `gcc` and
 `MSVC` are, have a look [here](http://remarkjs.com/remarkise?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmantidproject%2Fdocuments%2Fmaster%2FPresentations%2FDevMeetings%2F2016-01%2FSymbols_Gigg%2FSymbols_Gigg.md#1).
