@@ -6,7 +6,7 @@ For a good introduction to export symbols and what the nuances of `gcc` and
 Mantid has been using the default symbol behaviour of MSVC and GCC up until now.
 By default everything is hidden for `MSVC` and everything is visible
 for `gcc`. Because of this difference in visibility, a development branch
-might pass on the *RHEL X* and *Ubunutu* builds,  but can nevertheless fail
+might pass on the *RHEL X* and *Ubuntu* builds,  but can nevertheless fail
 on *Windows*. This leads to waisted time and effort in order find and understand
 the underlying issue. Hence, providing a common symbol visibility should streamline
 our development resources.
@@ -16,7 +16,7 @@ our development resources.
 The aim of issue [15283](https://github.com/mantidproject/mantid/issues/15283)
 was to make the symbol visibility consistent between `gcc` and `MSVC`. This required
 some modifications of the existing code. The vast majority of changes are related to
-explicit template instanitations. The main modifications are shown, via example, below.
+explicit template instantiations. The main modifications are shown, via example, below.
 
 ### Singletons
 
