@@ -1,5 +1,5 @@
 
-For a good introduction to export symbols and what the nuances of `gcc` and
+For a good introduction to exporting symbols and what the nuances of `gcc` and
 `MSVC` are, have a look [here](http://remarkjs.com/remarkise?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmantidproject%2Fdocuments%2Fmaster%2FPresentations%2FDevMeetings%2F2016-01%2FSymbols_Gigg%2FSymbols_Gigg.md#1).
 
 Mantid has been using the default symbol behaviour of MSVC and GCC up until now.
@@ -9,6 +9,41 @@ might pass on the *RHEL X* and *Ubuntu* builds,  but can nevertheless fail
 on *Windows*. This leads to waisted time and effort in order find and understand
 the underlying issue. Hence, providing a common symbol visibility should streamline
 our development resources.
+
+## Exporting symbols
+
+The specification of the exported symbols is achieved via an extended attribute syntax which is compiler-dependent. `MSVC` achieves this using `__declspec(dllexport)` and `__declspec(dllimport)`(see [here](https://msdn.microsoft.com/en-us/library/3y1sfaz2.aspx)). `gcc` makes use of `__attribute__ ((visibility ("default")))` (see [here](https://gcc.gnu.org/wiki/Visibility)) and compiler flags to set the visibility to `hidden`.
+
+This attribute syntax is used in the library-specfic `DllConfig.h` file. In the case of the `API` library then contents of the file are essentially:
+
+```cpp
+#ifdef IN_MANTID_API
+#define MANTID_API_DLL DLLExport
+#define EXTERN_MANTID_API
+#else
+#define MANTID_API_DLL DLLImport
+#define EXTERN_MANTID_API EXTERN_IMPORT
+#endif /* IN_MANTID_API*/
+```
+
+Developers will then use `MANTID_API_DLL` to specify which class/functions should be exported. (The use case of the extern macro is discussed below.) A typical use case would be:
+
+```cpp
+\\ in foo.h which is part of the API shared library
+namespace Mantid {
+namespace API {
+
+class MANTID_API_DLL Foo {
+...
+}; 
+...
+} // namespace API
+} // namespace Mantid
+```
+
+**Important:** Each library will have its own `DllConfig.h` with its own export macro, i.e. exporting in `Kernel` requires the use of `MANTID_KERNEL_DLL` and so on.
+
+### `GCC`
 
 ## Changes
 
