@@ -13,6 +13,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 3. Add the necessary 'taps'
 
         brew tap homebrew/science
+        brew tap homebrew/python
         brew tap mantidproject/mantid
         brew tap caskroom/cask
 
