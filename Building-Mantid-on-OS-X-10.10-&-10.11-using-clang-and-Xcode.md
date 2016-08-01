@@ -66,7 +66,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         sudo -H pip install sphinx
         # https://github.com/mantidproject/mantid/issues/13481
         sudo -H pip install "ipython[notebook]==3.2.1"
-        sudo -H pip install qtconsole
+        # qtconsole only required with ipython 4+ 
+        #sudo -H pip install qtconsole
         sudo -H pip install pygments
         sudo -H pip install pyzmq
 
