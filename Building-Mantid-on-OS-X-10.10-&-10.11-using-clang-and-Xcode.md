@@ -42,6 +42,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install hdf5 --c++11
         brew install libmxml
         brew install muparser
+        #Several unit tests fail with NeXus v4.4.2
+        #https://github.com/mantidproject/mantid/issues/17001
         brew install nexusformat433 --c++11
         brew install jsoncpp
         #removing tbb simplifies packaging
