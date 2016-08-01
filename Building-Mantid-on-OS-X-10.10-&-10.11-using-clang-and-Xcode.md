@@ -1,6 +1,9 @@
 These instructions are from the assumptions of a blank newly installed Mac and want to use the system python. Other python distributions may work but have not been tested. 
 
 1. First install Xcode and then clone the mantid git repository.
+  * The last version to support OS X Mavericks is Xcode 6.2
+  * The last version to support OS X Yosemite is Xcode 7.2.1
+  * Our OS X El Capitan build server is currently running Xcode 7.3.1
 
 2. Install Apple's Command Line tools (without this then /usr/include will not exist)
 
