@@ -42,7 +42,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install hdf5 --c++11
         brew install libmxml
         brew install muparser
-        brew install nexusformat --c++11
+        brew install nexusformat433 --c++11
         brew install jsoncpp
         #removing tbb simplifies packaging
         brew install opencascade7 --without-tbb --build-bottle
