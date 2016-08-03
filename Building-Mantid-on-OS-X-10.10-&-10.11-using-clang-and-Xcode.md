@@ -46,8 +46,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         #https://github.com/mantidproject/mantid/issues/17001
         brew install nexusformat433 --c++11
         brew install jsoncpp
-        #removing tbb simplifies packaging
-        brew install opencascade7 --without-tbb --build-bottle
+        brew install tbb --c++11
+        brew install opencascade --build-bottle
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
