@@ -33,7 +33,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         # installed with --build-bottle. And add --build-from-source.
         brew install sip --build-from-source
         brew install pyqt --build-from-source
-        brew install qscintilla2 --build-from-source
+        brew install qscintilla2-qt4 --build-from-source
         brew install poco --c++11
         brew install boost --c++11 
         # boost-python brings in homebrew's python if installed with --build-bottle.
