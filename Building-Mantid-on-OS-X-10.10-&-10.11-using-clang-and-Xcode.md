@@ -70,6 +70,8 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         #sudo -H pip install qtconsole
         sudo -H pip install pygments
         sudo -H pip install pyzmq
+        sudo -H pip install pycifrw
+
 
 8. Install the theme for sphinx
         
