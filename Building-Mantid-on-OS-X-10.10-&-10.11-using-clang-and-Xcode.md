@@ -60,7 +60,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
         brew cask install cmake
 
-7. Now to install the ipython stuff for the terminal in MantidPlot.
+7. Now to install the other python package dependencies:
 
         sudo easy_install pip
         sudo -H pip install sphinx
@@ -71,9 +71,10 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         sudo -H pip install pygments
         sudo -H pip install pyzmq
         sudo -H pip install pycifrw
-        # Version matches Windows & RHEL
+        # Version matches Windows/RHEL/Ubuntu (trusty)
         sudo -H pip install PyYAML==3.10
-
+        # Version matches Windows/RHEL/Ubuntu (trusty)
+        sudo -H pip install mock==1.0.1
 
 8. Install the theme for sphinx
         
