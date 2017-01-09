@@ -51,6 +51,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install qwt5
         brew install qwtplot3d
         brew install google-perftools
+        brew install librdkafka
 
 6. Uninstall homebrew Python that some of the dependencies insist on installing
 
