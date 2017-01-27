@@ -36,4 +36,6 @@ Others have plugins/config from other sources:
 Visual Studio Integration
 -------------------------
 
-The above link only provides the plugin for the most recent SVN build. The plugin built against clang-format 3.6 can be found [here](http://llvm.org/pre-releases/win-snapshots/ClangFormat-r228731.vsix).
+The above link only provides the plugin for the most recent SVN build. The plugin built against clang-format 3.6 can be found [here](http://llvm.org/pre-releases/win-snapshots/ClangFormat-r228731.vsix). To ensure that Visual Studio doesn't update the plugin go to: 
+
+*Tools* -> *Extensions and Updates* -> Untick *Automatically Update this Extension* for Clang Format
