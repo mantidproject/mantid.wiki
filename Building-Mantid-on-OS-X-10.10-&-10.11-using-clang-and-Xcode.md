@@ -21,7 +21,6 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew tap caskroom/cask
         brew tap cartr/qt4
         brew tap-pin cartr/qt4
-        brew install qt
 
 5. Install required dependencies (will make a mantid-developer formula soon)
    If you plan on distributing your application bundle, change `brew install` to `brew install --build-bottle`
