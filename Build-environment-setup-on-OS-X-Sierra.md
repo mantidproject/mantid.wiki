@@ -16,3 +16,8 @@ brew tap caskroom/cask
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 ``` 
+5. Install the necessary dependencies in the right sequence
+
+```
+brew cask install mactex
+```
