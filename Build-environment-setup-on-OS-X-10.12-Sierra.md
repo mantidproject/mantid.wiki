@@ -21,6 +21,7 @@ brew tap-pin cartr/qt4
 ```
 brew cask install mactex
 brew install openssl
+brew install cmake
 ```
 
 CAVEATS:
