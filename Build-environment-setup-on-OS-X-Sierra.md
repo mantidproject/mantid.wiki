@@ -4,11 +4,11 @@
 3. Install home-brew package manager
 > ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 4. Add the necessary 'taps'
-'''
+```
 brew tap homebrew/science
 brew tap homebrew/python
 brew tap mantidproject/mantid
 brew tap caskroom/cask
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
-'''
+``` 
