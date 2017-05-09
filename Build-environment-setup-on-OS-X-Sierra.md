@@ -11,7 +11,6 @@
 
 ```
 brew tap homebrew/science
-brew tap homebrew/python
 brew tap mantidproject/mantid
 brew tap caskroom/cask
 brew tap cartr/qt4
