@@ -1,11 +1,15 @@
 1. Install Xcode from AppStore
 2. Install Xcode command line tools 
 
-    ```xcode-select --install```
+```
+xcode-select --install
+```
 
 3. Install home-brew package manager
 
-    ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 4. Add the necessary 'taps'
 
