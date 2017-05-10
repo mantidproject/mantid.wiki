@@ -89,13 +89,13 @@ echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/
 
     - restart the computer
     - before the apple logo appears press `Command+R` to enter the recovery mode
-    - when in recovery mode, go to Utilities>Terminal and type
+    - when in recovery mode, go to `Utilities>Terminal` and type
     ```
     csrutil disable
     ```
     - reboot again
 
-13. Now that SIP is disable we can do the necessary patch:
+13. Now that SIP is disabled we can do the necessary patch:
 
 ```
 cd /usr/include/python2.7
