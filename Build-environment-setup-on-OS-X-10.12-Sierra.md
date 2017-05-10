@@ -23,9 +23,13 @@ brew cask install mactex
 brew install openssl
 brew install cmake
 brew install qt@4 --build-bottle
+brew install sip --build-from-source
+brew install pyqt@4 --build-from-source
 ```
 
 CAVEATS:
+
+OPENSSL:
 
 A CA file has been bootstrapped using certificates from the SystemRoots
 keychain. To add additional certificates (e.g. the certificates added in
@@ -45,3 +49,15 @@ If you need to have this software first in your PATH run:
 For compilers to find this software you may need to set:
     LDFLAGS:  -L/usr/local/opt/openssl/lib
     CPPFLAGS: -I/usr/local/opt/openssl/include
+
+
+SIP:
+
+The sip-dir for Python is /usr/local/share/sip.
+
+Python modules have been installed and Homebrew's site-packages is not
+in your Python sys.path, so you will not be able to import the modules
+this formula installed. If you plan to develop with these modules,
+please run:
+  mkdir -p /Users/vardanyan/Library/Python/2.7/lib/python/site-packages
+  echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> /Users/vardanyan/Library/Python/2.7/lib/python/site-packages/homebrew.pth
