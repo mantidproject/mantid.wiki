@@ -83,6 +83,15 @@ mkdir -p ~/Library/Python/2.7/lib/python/site-packages
 echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 ```
 
+11. Git clone mantid repository
+
+12. Disable the system integrity protection
+
+13. Patch the header
+
+14. Enable again the system integrity protection
+
+
 CAVEATS:
 
 OPENSSL:
