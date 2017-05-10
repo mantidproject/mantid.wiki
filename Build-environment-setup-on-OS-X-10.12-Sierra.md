@@ -16,7 +16,7 @@ brew tap caskroom/cask
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 ``` 
-5. Install the necessary dependencies in the right sequence
+5. Install the necessary dependencies
 
 ```
 brew cask install mactex
@@ -54,11 +54,23 @@ brew uninstall --ignore-dependencies python3
 sudo easy_install pip
 ```
 
-If does not work, download the tarball of the last version from https://pypi.python.org/simple/pip/, and then
+8. Install necessary python packages with pip
+
 ```
-sudo easy_install pip-9.0.1.tar.gz
+sudo -H pip install sphinx --ignore-installed
+sudo -H pip install "ipython[notebook]==3.2.1"
+sudo -H pip install pycifrw
+sudo -H pip install PyYAML==3.10
+sudo -H pip install mock==1.0.1
+sudo pip install sphinx_bootstrap_theme
+sudo pip install psutil
 ```
 
+9. Install h5py
+
+```
+brew install h5py
+```
 
 CAVEATS:
 
