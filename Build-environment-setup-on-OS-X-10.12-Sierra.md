@@ -74,9 +74,10 @@ brew install h5py
 
 10. Add Homebrew’s site-packages to your python path.
 
-        mkdir -p ~/Library/Python/2.7/lib/python/site-packages
-        echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
-
+```
+mkdir -p ~/Library/Python/2.7/lib/python/site-packages
+echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
+```
 
 CAVEATS:
 
