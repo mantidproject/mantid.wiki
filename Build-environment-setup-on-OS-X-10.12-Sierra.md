@@ -48,6 +48,18 @@ brew install librdkafka
 brew uninstall --ignore-dependencies python3
 ```
 
+7. Install pip python package manager
+
+```
+sudo easy_install pip
+```
+
+If does not work, download the tarball of the last version from https://pypi.python.org/simple/pip/, and then
+```
+sudo easy_install pip-9.0.1.tar.gz
+```
+
+
 CAVEATS:
 
 OPENSSL:
