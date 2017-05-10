@@ -83,14 +83,33 @@ mkdir -p ~/Library/Python/2.7/lib/python/site-packages
 echo '/usr/local/lib/python2.7/site-packages' > ~/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 ```
 
-11. Git clone mantid repository
+11. Git clone the mantid repository
 
-12. Disable the system integrity protection
+12. Disable the system integrity protection (SIP). To do this 
 
-13. Patch the header
+    - restart the computer
+    - before the apple logo appears press `Command+R` to enter the recovery mode
+    - when in recovery mode, go to Utilities>Terminal and type
+    ```
+    csrutil disable
+    ```
+    - reboot again
 
-14. Enable again the system integrity protection
+13. Now that SIP is disable we can do the necessary patch:
 
+```
+cd /usr/include/python2.7
+sudo cp pyport.h pyport.h.original
+sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
+```
+
+14. Enable again the system integrity protection by repeating Step 12 and typing this time:
+
+```
+crsutil enable
+```
+
+15. Open mantid project from Qt Creator, and you should be able to run cmake and build
 
 CAVEATS:
 
