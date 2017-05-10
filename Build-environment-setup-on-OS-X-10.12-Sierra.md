@@ -25,6 +25,7 @@ brew install cmake
 brew install qt@4 --build-bottle
 brew install sip --build-from-source
 brew install pyqt@4 --build-from-source
+brew install qscintilla2qt4 --build-from-source
 ```
 
 CAVEATS:
