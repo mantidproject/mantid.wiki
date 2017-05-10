@@ -22,7 +22,7 @@ brew tap-pin cartr/qt4
 brew cask install mactex
 brew install openssl
 brew install cmake
-brew install cartr/qt4/qt@4 --with-qt3support --build-bottle
+brew install qt@4 --build-bottle
 ```
 
 CAVEATS:
