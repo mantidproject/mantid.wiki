@@ -34,7 +34,18 @@ brew install hdf5 --c++11
 brew install libmxml
 brew install muparser
 brew install nexusformat --c++11
+brew install jsoncpp
+brew install tbb --c++11
+brew install opencascade --build-bottle
+brew install qwt5
+brew install qwtplot3d
+brew install google-perftools
+brew install librdkafka
+```
 
+6. Uninstall the brew python
+```
+brew uninstall --ignore-dependencies python3
 ```
 
 CAVEATS:
