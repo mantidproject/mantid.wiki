@@ -1,4 +1,4 @@
-The following instructions setup the build environment for mantid using clang compiler and python provided by the system, and all the other dependencies installed with brew. The drawback is that one has little control over python version and OpenMP will not be found.
+The following instructions setup the build environment for mantid using clang compiler and python provided by the system, and all the other dependencies installed with brew. The drawback is that one has little control over python version and OpenMP will not be found. Make sure you have Qt Creator IDE installed (just the creator not the full thing with Qt5 included, this will cause some further confusion). Optionally one can have cmake (GUI) app installed from AppStore as well.
 
 1. Install Xcode from AppStore
 2. Install Xcode command line tools 
