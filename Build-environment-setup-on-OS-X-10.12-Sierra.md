@@ -117,6 +117,14 @@ crsutil enable
     - `CXX=/usr/bin/clang++`
     - `PATH=/usr/local/bin/:$PATH`, local bin contains the symlink to the brew packages, which have to come first in path, before `/usr/bin`. That's why it is important not to have python or clang (with this setup) in brew.
     
+
+16. Add to your `.profile`
+```
+export PYTHONPATH=$BUILDMANTID/bin
+```
+
+17. You should now be able to mantid.
+
 CAVEATS:
 
 OPENSSL:
