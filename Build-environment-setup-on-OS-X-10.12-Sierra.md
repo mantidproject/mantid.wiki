@@ -1,3 +1,5 @@
+The following instructions setup the build environment for mantid using clang compiler and python provided by the system, and all the other dependencies installed with brew. The drawback is that one has little control over python version and OpenMP will not be found.
+
 1. Install Xcode from AppStore
 2. Install Xcode command line tools 
 
@@ -20,7 +22,7 @@ brew tap caskroom/cask
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
 ``` 
-5. Install the necessary dependencies
+5. Install the necessary dependencies. Note that some of these will bring brew python with them as dependency.
 
 ```
 brew cask install mactex
@@ -109,8 +111,12 @@ sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
 crsutil enable
 ```
 
-15. Open mantid project from Qt Creator, and you should be able to run cmake and build
+15. Open mantid project from Qt Creator, and you should be able to run cmake and build, given the right environment:
 
+    - `CC=/usr/bin/clang`
+    - `CXX=/usr/bin/clang++`
+    - `PATH=/usr/local/bin/:$PATH`, local bin contains the symlink to the brew packages, which have to come first in path, before `/usr/bin`. That's why it is important not to have python or clang (with this setup) in brew.
+    
 CAVEATS:
 
 OPENSSL:
