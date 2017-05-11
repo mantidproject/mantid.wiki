@@ -115,47 +115,16 @@ crsutil enable
 
     - `CC=/usr/bin/clang`
     - `CXX=/usr/bin/clang++`
-    - `PATH=/usr/local/bin/:$PATH`, local bin contains the symlink to the brew packages, which have to come first in path, before `/usr/bin`. That's why it is important not to have python or clang (with this setup) in brew.
+    - `PATH=/usr/local/bin/:$PATH`
+
+Local bin contains the symlink to the brew packages, which have to come first in path, before `/usr/bin`. That's why it is important not to have python or clang (with this setup) in brew.
     
 
 16. Add to your `.profile`
+
 ```
 export PYTHONPATH=$BUILDMANTID/bin
 ```
 
 17. You should now be able to mantid.
 
-CAVEATS:
-
-OPENSSL:
-
-A CA file has been bootstrapped using certificates from the SystemRoots
-keychain. To add additional certificates (e.g. the certificates added in
-the System keychain), place .pem files in
-  /usr/local/etc/openssl/certs
-
-and run
-  /usr/local/opt/openssl/bin/c_rehash
-
-This formula is keg-only, which means it was not symlinked into /usr/local.
-
-Apple has deprecated use of OpenSSL in favor of its own TLS and crypto libraries
-
-If you need to have this software first in your PATH run:
-  echo 'export PATH="/usr/local/opt/openssl/bin:$PATH"' >> ~/.bash_profile
-
-For compilers to find this software you may need to set:
-    LDFLAGS:  -L/usr/local/opt/openssl/lib
-    CPPFLAGS: -I/usr/local/opt/openssl/include
-
-
-SIP:
-
-The sip-dir for Python is /usr/local/share/sip.
-
-Python modules have been installed and Homebrew's site-packages is not
-in your Python sys.path, so you will not be able to import the modules
-this formula installed. If you plan to develop with these modules,
-please run:
-  mkdir -p /Users/vardanyan/Library/Python/2.7/lib/python/site-packages
-  echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> /Users/vardanyan/Library/Python/2.7/lib/python/site-packages/homebrew.pth
