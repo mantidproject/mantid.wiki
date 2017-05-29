@@ -50,7 +50,7 @@ brew install google-perftools
 brew install librdkafka
 ```
 
-6. Uninstall the brew python
+6. Uninstall the brew python if it has been previously installed
 ```
 brew uninstall --ignore-dependencies python3
 ```
