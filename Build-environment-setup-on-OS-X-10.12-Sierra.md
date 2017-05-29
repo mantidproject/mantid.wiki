@@ -25,6 +25,7 @@ brew tap-pin cartr/qt4
 5. Install the necessary dependencies. Note that some of these will bring brew python with them as dependency.
 
 ```
+brew cask install xquartz
 brew cask install mactex
 brew install openssl
 brew install cmake
@@ -127,4 +128,3 @@ export PYTHONPATH=$BUILDMANTID/bin
 ```
 
 17. You should now be able to mantid.
-
