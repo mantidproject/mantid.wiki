@@ -31,6 +31,11 @@ brew install openssl
 brew install cmake
 brew install qt@4 --build-bottle
 brew install sip --build-from-source
+```
+
+If, while configuring Mantid, cmake complains that it cannot find sip, uninstall the package by `brew uninstall --ignore-dependencies sip`, reinstall it using the line above and follow the instructions on how to add Homebrew's site-packages to Python `sys.path`.
+
+```
 brew install pyqt@4 --build-from-source
 brew install qscintilla2qt4 --build-from-source
 brew install poco
