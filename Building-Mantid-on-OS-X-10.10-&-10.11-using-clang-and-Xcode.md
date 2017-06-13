@@ -16,7 +16,6 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 3. Add the necessary 'taps'. The last 4 are to use qt4.
 
         brew tap homebrew/science
-        brew tap homebrew/python
         brew tap mantidproject/mantid
         brew tap caskroom/cask
         brew tap cartr/qt4
