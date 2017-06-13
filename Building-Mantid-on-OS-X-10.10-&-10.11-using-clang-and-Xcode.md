@@ -46,7 +46,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install muparser
         #Several unit tests fail with NeXus v4.4.2
         #https://github.com/mantidproject/mantid/issues/17001
-        brew install nexusformat433 --c++11
+        brew install nexusformat --c++11
         brew install jsoncpp
         brew install tbb --c++11
         brew install opencascade --build-bottle
