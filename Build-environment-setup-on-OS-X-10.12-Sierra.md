@@ -27,6 +27,7 @@ brew tap-pin cartr/qt4
 ```
 brew cask install xquartz
 brew cask install mactex
+brew install git
 brew install openssl
 brew install cmake
 brew install qt@4 --build-bottle
@@ -37,6 +38,7 @@ brew install poco
 brew install boost --c++11
 brew install boost-python --c++11 --build-from-source
 brew install gsl
+brew install gcc
 brew install hdf5 --c++11
 brew install libmxml
 brew install muparser
