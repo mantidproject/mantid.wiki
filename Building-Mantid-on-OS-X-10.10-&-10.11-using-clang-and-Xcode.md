@@ -28,13 +28,16 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         # mactex is optional, needed for parsing equations in qthelp documentation.
         brew cask install mactex
         brew install openssl
-        brew install qt --with-qt3support --build-bottle
         brew install cmake
+        brew install qt@4 --with-qt3support --build-bottle
         # sip,pyqt and qscintilla2 bring in homebrew's python if
         # installed with --build-bottle. And add --build-from-source.
         brew install sip --build-from-source
-        brew install pyqt --build-from-source
+        brew install pyqt@4 --build-from-source
         brew install qscintilla2qt4 --build-from-source
+        brew install qt --build-bottle
+        brew install pyqt --build-from-source
+        brew install qscintilla2 --build-from-source     
         brew install poco --c++11
         brew install boost --c++11 
         # boost-python brings in homebrew's python if installed with --build-bottle.
