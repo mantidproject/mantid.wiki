@@ -34,6 +34,9 @@ brew install qt@4 --build-bottle
 brew install sip --build-from-source
 brew install pyqt@4 --build-from-source
 brew install qscintilla2qt4 --build-from-source
+brew install qt --build-bottle
+brew install pyqt --build-from-source
+brew install qscintilla2 --build-from-source     
 brew install poco
 brew install boost --c++11
 brew install boost-python --c++11 --build-from-source
