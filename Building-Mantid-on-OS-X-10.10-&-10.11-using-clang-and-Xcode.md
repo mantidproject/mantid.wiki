@@ -32,7 +32,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         brew install qt@4 --with-qt3support --build-bottle
         # sip,pyqt and qscintilla2 bring in homebrew's python if
         # installed with --build-bottle. And add --build-from-source.
-        brew install sip --build-from-source
+        brew install sip --build-from-source --without-python3
         brew install pyqt@4 --build-from-source
         brew install qscintilla2qt4 --build-from-source
         brew install qt --build-bottle
