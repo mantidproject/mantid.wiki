@@ -73,6 +73,7 @@ These instructions are from the assumptions of a blank newly installed Mac and w
         sudo -H pip install "ipython[notebook]==3.2.1"
         # qtconsole only required with ipython 4+ 
         #sudo -H pip install qtconsole
+        sudo -H pip install qtpy
         sudo -H pip install pygments
         sudo -H pip install pyzmq
         sudo -H pip install pycifrw
