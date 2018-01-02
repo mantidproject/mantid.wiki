@@ -16,7 +16,6 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 4. Add the necessary 'taps'
 
 ```
-brew tap homebrew/science
 brew tap mantidproject/mantid
 brew tap caskroom/cask
 brew tap cartr/qt4
