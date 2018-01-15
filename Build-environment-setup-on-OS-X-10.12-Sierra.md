@@ -73,6 +73,7 @@ sudo easy_install pip
 ```
 sudo -H pip install sphinx --ignore-installed
 sudo -H pip install "ipython[notebook]==3.2.1"
+sudo -H pip install qtpy
 sudo -H pip install pycifrw
 sudo -H pip install PyYAML==3.10
 sudo -H pip install mock==1.0.1
