@@ -15,6 +15,11 @@ These instructions are from the assumptions of a blank newly installed Mac and w
 
 3. Add the necessary 'taps'. The last 4 are to use qt4.
 
+In order to be able to 'tap' the `mantidproject/mantid` 'tap' we need to have a couple of packages installed
+
+        brew install git
+        brew install git-lfs
+
         brew tap homebrew/science
         brew tap mantidproject/mantid
         brew tap caskroom/cask
