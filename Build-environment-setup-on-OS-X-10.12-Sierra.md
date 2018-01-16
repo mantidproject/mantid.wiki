@@ -13,7 +13,14 @@ xcode-select --install
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
+
 4. Add the necessary 'taps'
+
+In order to be able to 'tap' the `mantidproject/mantid` 'tap' we need to have a couple of packages installed
+```
+brew install git
+brew install git-lfs
+```
 
 ```
 brew tap mantidproject/mantid
@@ -26,7 +33,6 @@ brew tap-pin cartr/qt4
 ```
 brew cask install xquartz
 brew cask install mactex
-brew install git
 brew install openssl
 brew install cmake
 brew install qt@4 --build-bottle
