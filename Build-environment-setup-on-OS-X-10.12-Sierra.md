@@ -123,7 +123,7 @@ sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
 14. Enable again the system integrity protection by repeating Step 12 and typing this time:
 
 ```
-crsutil enable
+csrutil enable
 ```
 
 15. Open mantid project from Qt Creator, and you should be able to run cmake and build, given the right environment:
