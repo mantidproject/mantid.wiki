@@ -86,7 +86,7 @@ sudo -H pip install mock==1.0.1
 sudo pip install sphinx_bootstrap_theme
 sudo pip install psutil
 sudo pip install qtawesome
-sudo pip install matplotlib
+sudo pip install "matplotlib>=2.1.2"
 ```
 
 9. Install h5py
