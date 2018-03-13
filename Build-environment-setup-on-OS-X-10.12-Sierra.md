@@ -35,6 +35,7 @@ brew cask install xquartz
 brew cask install mactex
 brew install openssl
 brew install cmake
+brew install ninja --without-test
 brew install qt@4 --build-bottle
 brew install sip --build-from-source --without-python
 brew install pyqt@4 --build-from-source
