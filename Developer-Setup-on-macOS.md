@@ -73,7 +73,7 @@ sudo cp pyport.h pyport.h.original
 sudo patch pyport.h $MANTIDCHECKOUTROOT/buildconfig/pyport.patch
 ```
 
-16. Enable again the system integrity protection by repeating Step 12 and typing this time:
+16. Enable again the system integrity protection by repeating Step 14 and typing this time:
 
 ```
 csrutil enable
