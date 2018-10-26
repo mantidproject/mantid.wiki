@@ -1,0 +1,1 @@
+These are the steps to setup the mantid dependencies on macOS.
