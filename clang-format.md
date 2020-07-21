@@ -22,7 +22,7 @@ Most everything can attach to clang-format. The list in [clang-format's document
 * [BBEdit](http://clang.llvm.org/docs/ClangFormat.html#bbedit-integration)
 * [emacs](http://clang.llvm.org/docs/ClangFormat.html#emacs-integration)
 * [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration) (llvm) or [vim](https://github.com/rhysd/vim-clang-format) (rhysd)
-* [Visual Studio](https://devblogs.microsoft.com/cppblog/clang-llvm-support-in-visual-studio/): See notes below
+* [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/ide/reference/options-text-editor-c-cpp-formatting?view=vs-2019): See notes below
 * [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format)
 
 Others have plugins/config from other sources:
