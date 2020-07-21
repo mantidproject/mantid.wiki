@@ -2,7 +2,7 @@ This page describes how to use and configure [clang-format](http://clang.llvm.or
 
 Version
 -------
-Formatting is enforced by the build servers, which use version `3.6`. It is strongly advised to use this version also.
+Formatting is enforced by the build servers, which use version `6.0`. It is strongly advised to use this version also.
 
 Using git to format
 ------------------------
