@@ -35,7 +35,7 @@ Others have plugins/config from other sources:
 
 Visual Studio Integration
 -------------------------
-Visual Studio 2019 now provides native support for Clang\LLVM. The settings are on the Tools, Options screen under Text Editor, C/C++, Formatting. If the Default formatting style setting is set to "Visual Studio" then Visual Studio will look for a .clang-format file in the root of the source code directory and apply the style specified in there (which is LLVM for Mantid).
+Visual Studio 2019 now provides native support for Clang\LLVM. The settings are on the Tools, Options screen under Text Editor, C/C++, Formatting. If the Default formatting style setting is set to "Visual Studio" then Visual Studio will look for a .clang-format file in the root of the source code directory and apply the style specified in there (which is LLVM for Mantid). The clang-format executable that is part of the Visual Studio installation isn't guaranteed to be the same as the one used by Mantid so it is recommended that the "Use custom clang-format.exe" option is used to point at the required version.
 
 For older versions of Visual Studio (eg VS 2017) a plugin is available (http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration). This link only provides the plugin for the most recent SVN build. The plugin built against clang-format 6.0 is available in `mantid\external\src\ThirdParty\bin\ClangFormat-6.0.vsix` but unfortunately LLVM no longer provide this as a download.
 
