@@ -22,7 +22,7 @@ Most everything can attach to clang-format. The list in [clang-format's document
 * [BBEdit](http://clang.llvm.org/docs/ClangFormat.html#bbedit-integration)
 * [emacs](http://clang.llvm.org/docs/ClangFormat.html#emacs-integration)
 * [vim](http://clang.llvm.org/docs/ClangFormat.html#vim-integration) (llvm) or [vim](https://github.com/rhysd/vim-clang-format) (rhysd)
-* [Visual Studio](http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration): See notes below
+* [Visual Studio](https://devblogs.microsoft.com/cppblog/clang-llvm-support-in-visual-studio/): See notes below
 * [git-clang-format](https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format)
 
 Others have plugins/config from other sources:
@@ -35,8 +35,9 @@ Others have plugins/config from other sources:
 
 Visual Studio Integration
 -------------------------
+Visual Studio 2019 now provides native support for Clang\LLVM. The settings are on the Tools, Options screen under Text Editor, C/C++, Formatting. If the Default formatting style setting is set to "Visual Studio" then Visual Studio will look for a .clang-format file in the root of the source code directory and apply the style specified in there (which is LLVM for Mantid).
 
-The above link only provides the plugin for the most recent SVN build. The plugin built against clang-format 3.6 is `ClangFormat-r228731.vsix` but unfortunately LLVM no longer provide this as a download. A copy is available from ISIS it the same location as the VS2015 offline setup package.
+For older versions of Visual Studio (eg VS 2017) a plugin is available (http://clang.llvm.org/docs/ClangFormat.html#visual-studio-integration). This link only provides the plugin for the most recent SVN build. The plugin built against clang-format 6.0 is available in `mantid\external\src\ThirdParty\bin\ClangFormat-6.0.vsix` but unfortunately LLVM no longer provide this as a download.
 
 To ensure that Visual Studio doesn't update the plugin go to: 
 
