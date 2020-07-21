@@ -1,4 +1,5 @@
 This page describes how to use and configure [clang-format](http://clang.llvm.org/docs/ClangFormat.html). clang-format is a command line tool built on top of llvm that enforces whitespace conventions for c/c++ code. The clang-format tool is part of the clang package. This will be installed when the mantid-developer package is installed for non-Windows users. For Windows users an installer is available ([here](https://releases.llvm.org/6.0.0/LLVM-6.0.0-win64.exe))
+
 The configuration for it ([.clang-format](https://github.com/mantidproject/mantid/blob/master/.clang-format)) is in the root directory of the repository and is discovered by the tool automatically. clang-format includes support for e.g. the coding styles: LLVM, Google, Chromium and Mozilla. Mantid uses the [llvm style](http://llvm.org/docs/CodingStandards.html#source-code-formatting), see also the Mantid C++ coding standards [page](http://www.mantidproject.org/C%2B%2B_Coding_Standards).
 
 Version
